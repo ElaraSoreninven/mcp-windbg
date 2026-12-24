@@ -241,3 +241,11 @@ Read about the development journey: [The Future of Crash Analysis: AI Meets WinD
 ## License
 
 MIT
+
+
+## Contributing
+All contributions are welcome.
+Please search open issues before creating a new one.
+Keep pull requests small and focused.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
