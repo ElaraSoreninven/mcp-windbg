@@ -249,3 +249,19 @@ Please search open issues before creating a new one.
 Keep pull requests small and focused.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## API Design Principles
+
+These principles guide every mcp-windbg API change.
+
+1. **RESTful URLs** — nouns for resources, HTTP verbs for actions
+2. **JSON by default** — no XML; use problem+json for errors
+3. **Filter, sort, paginate** — every list endpoint supports `?filter=`, `?sort=`, `?limit=`
+4. **Stateless** — no server-side sessions; tokens only
+5. **Idempotent writes** — `PUT` / `DELETE` safe to retry; `POST` uses `Idempotency-Key`
+6. **Version in path** — `/api/v1/items`, `/api/v2/items` (no query-param versioning)
+7. **Rate limit everything** — public endpoints get capped; retry with backoff
+8. **Deprecate gracefully** — add `Sunset` header, support at least one minor release
+
+Violation? Open a PR review comment.
